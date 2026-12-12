@@ -6,11 +6,11 @@
     "cors": "^2.8.5",
     "express": "^4.18.2",
     "http-server": "^14.1.1",
-    "npm": "^6.14.18",
+    "npm": "^12.2.3",
     "path": "^0.12.7",
     "react": "^16.6.3",
     "react-dom": "^16.6.3",
-    "react-scripts": "^1.1.5",
+    "react-scripts": "^5.0.1",
     "storybook": "^7.0.7",
     "storybook-react": "^3.2.16",
     "styled-components": "^3.4.10"
@@ -38,7 +38,7 @@
     "eslint-plugin-jest": "^22.1.2",
     "eslint-plugin-prettier": "^3.0.0",
     "eslint-plugin-react": "^7.11.1",
-    "jest": "^23.6.0",
+    "jest": "^30.5.2",
     "nodemon": "^1.18.9",
     "prettier": "^1.15.3",
     "serverless-offline": "^4.2.1"
